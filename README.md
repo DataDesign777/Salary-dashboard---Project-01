@@ -62,7 +62,7 @@ Checks job title, country, schedule type, and excludes blank salaries. Utilizes 
 ```
 =FILTER(J2#,(NOT(ISNUMBER(SEARCH("and",J2#))+ISNUMBER(SEARCH(",",J2#))))*(J2#<>0))
 ```
-This Excel formula above employs the FILTER() function to exclude entries containing "and" or commas, and omit zero values, as displayed in picture below.
+This Excel formula above employs the FILTER() function to exclude entries containing "and" or commas, and omit zero values, as displayed in picture below.  
 <img width="254" height="99" alt="Screenshot 2026-12-18 051555" src="https://github.com/user-attachments/assets/585fb0aa-2cbe-4112-8fd5-800def9f62f2" />  
 
 #### IF() equal to or not equal to
