@@ -3,7 +3,7 @@
 ![Portfolio.gif](Gif_full_Dashboard.gif)
 
 ## Introduction
-I built an interactive Excel dashboard to analyze 2023 data job salaries across different countries, job schedules, and data roles. This tool helps job seekers explore which roles are actually available in their location and see what kind of compensation they can realistically expect. Along with the median pay the dashboard breaks down job counts and job posting platforms. As you can see above with just a few clicks you can get a quick snap shot of what your looking for.  
+I've built an interactive Excel dashboard to analyze 2023 data job salaries across different countries, job schedules, and data roles. This tool helps job seekers explore which roles are actually available in their location and see what kind of compensation they can realistically expect. Along with the median pay the dashboard breaks down job counts and job posting platforms. As you can see above with just a few clicks you can get a quick snap shot of what your looking for.  
 
 ### Excel Skills Used
 
